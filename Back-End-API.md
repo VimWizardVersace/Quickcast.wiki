@@ -34,9 +34,11 @@ Note: this can get complicated, and IDK how it works on mac/linux. HERE GOES!!!
 3. Navigate to the bin folder in your MongoDB install path (On my machine, this is C:\Program Files\MongoDB\Server\3.0\bin)
 4. Type the following
 
-	$ mongod --dbpath /path/to/back_end/quickAPI/data
+	`$ mongod --dbpath /path/to/back_end/quickAPI/data`
+
 	e.g.:
-	$ mongod --dbpath B:\Documents\RCOS\back_end\quickAPI\data
+
+	`$ mongod --dbpath B:\Documents\RCOS\back_end\quickAPI\data`
 
 5. In a different session, open up the MongoDB shell by typing:
 
